@@ -1,0 +1,6 @@
+{
+  "rl_test": {
+    "train": "data/rl_test/train.parquet",
+    "test": "data/rl_test/test.parquet"
+  }
+}
